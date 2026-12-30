@@ -1,5 +1,5 @@
-const CACHE = "bct-pwa-v107";
-const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
+const CACHE = "bct-pwa-v111";
+const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./privacidade.html", "./termos.html"];
 self.addEventListener("install", (e) => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).catch(() => {}));
