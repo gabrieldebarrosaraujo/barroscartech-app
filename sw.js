@@ -1,4 +1,4 @@
-const CACHE = "bct-pwa-v113";
+const CACHE = "bct-pwa-v114";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./privacidade.html", "./termos.html"];
 self.addEventListener("install", (e) => {
   self.skipWaiting();
